@@ -1,4 +1,3 @@
-# Introduction to Work4j
 Work4j is an open-source library to create distributed, highly available job scheduler.
 
 ## Main concepts
