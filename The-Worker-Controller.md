@@ -25,5 +25,12 @@ var config = WorkerConfiguration.builder()
 ```
 This controls the main aspects of worker's behavior:
 
+| Property | Description | Default Value |
+| --- | --- | --- |
+| Cluster | The name of target cluster to join | The cluster "/" is used by default. |
+| Cluster | The name of target cluster to join | The cluster "/" is used by default. |
+| Cluster | The name of target cluster to join | The cluster "/" is used by default. |
+| Cluster | The name of target cluster to join | The cluster "/" is used by default. |
+
 
 
